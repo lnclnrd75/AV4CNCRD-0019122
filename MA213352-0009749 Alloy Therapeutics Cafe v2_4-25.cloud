@@ -1,0 +1,14 @@
+[LG_CLOUD_INFORMATION]
+NumDevices=3
+DeviceIndex1=2
+DeviceType1=2
+DeviceName1=C2N-CBD-P
+DeviceComment1=C2N-CBD-P
+DeviceIndex2=8
+DeviceType2=1
+DeviceName2=TCP/IP Client
+DeviceComment2=Projector
+DeviceIndex3=9
+DeviceType3=1
+DeviceName3=TCP/IP Client
+DeviceComment3=TCP/IP USB Camera Switch
